@@ -1,6 +1,7 @@
     (function () {
         'use strict';
-        const API_BASE = 'http://localhost:3000';
+        //const API_BASE = 'http://localhost:3000';
+        const API_BASE = 'https://captcha-ruby.vercel.app';
         const RECAPTCHA_SITE_KEY = "6LdCAWcsAAAAAOD7Dfazemnv6nGHTGj3i1tVsETc";
         const scripts = document.getElementsByTagName('script');
         const currentScript = scripts[scripts.length - 1];
